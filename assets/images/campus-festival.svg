@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Campus Cultural and Tech Festival illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="65%" stop-color="#122a4d"/>
+      <stop offset="100%" stop-color="#1e4e79"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="navyRoof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0b1b33"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+    <radialGradient id="festGlow"><stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  
+    <circle cx="60" cy="55" r="1.8" fill="#fef3c7" opacity="0.65"/><circle cx="130" cy="90" r="1.2" fill="#fef3c7" opacity="0.65"/><circle cx="210" cy="45" r="1.5" fill="#fef3c7" opacity="0.65"/><circle cx="320" cy="80" r="1.2" fill="#fef3c7" opacity="0.65"/><circle cx="460" cy="50" r="1.7" fill="#fef3c7" opacity="0.65"/><circle cx="580" cy="72" r="1.3" fill="#fef3c7" opacity="0.65"/><circle cx="690" cy="42" r="1.8" fill="#fef3c7" opacity="0.65"/><circle cx="740" cy="105" r="1.2" fill="#fef3c7" opacity="0.65"/><circle cx="95" cy="140" r="1.1" fill="#fef3c7" opacity="0.65"/><circle cx="645" cy="135" r="1.3" fill="#fef3c7" opacity="0.65"/>
+    <circle cx="400" cy="240" r="240" fill="url(#festGlow)"/>
+    <!-- String lights draped across night sky -->
+    <path d="M0 95 Q200 165 400 105 Q600 165 800 95" fill="none" stroke="#94a3b8" stroke-width="2" opacity="0.6"/>
+    <circle cx="24" cy="134" r="6" fill="#fcd34d"/><circle cx="90" cy="120" r="6" fill="#38bdf8"/><circle cx="156" cy="106" r="6" fill="#34d399"/><circle cx="222" cy="106" r="6" fill="#fcd34d"/><circle cx="288" cy="120" r="6" fill="#38bdf8"/><circle cx="354" cy="134" r="6" fill="#34d399"/><circle cx="420" cy="134" r="6" fill="#fcd34d"/><circle cx="486" cy="120" r="6" fill="#38bdf8"/><circle cx="552" cy="106" r="6" fill="#34d399"/><circle cx="618" cy="106" r="6" fill="#fcd34d"/><circle cx="684" cy="120" r="6" fill="#38bdf8"/><circle cx="750" cy="134" r="6" fill="#34d399"/>
+    <!-- Open-air festival stage -->
+    <g filter="url(#softShadow)">
+      <polygon points="160,340 200,190 600,190 640,340" fill="#1e3a5f"/>
+      <rect x="195" y="180" width="410" height="16" rx="4" fill="#0b1b33"/>
+      <!-- Stage light beams -->
+      <polygon points="245,196 180,350 320,350" fill="#38bdf8" opacity="0.22"/>
+      <polygon points="400,196 310,350 490,350" fill="#f59e0b" opacity="0.26"/>
+      <polygon points="555,196 480,350 620,350" fill="#10b981" opacity="0.22"/>
+      <rect x="275" y="218" width="250" height="106" rx="8" fill="#0b1b33" stroke="#f59e0b" stroke-width="3"/>
+      <circle cx="400" cy="270" r="32" fill="#38bdf8" opacity="0.3"/>
+      <polygon points="390,254 422,270 390,286" fill="#fcd34d"/>
+      <rect x="140" y="340" width="520" height="22" rx="4" fill="#0f2544"/>
+      <rect x="155" y="338" width="490" height="4" fill="url(#goldGrad)"/>
+    </g>
+    <!-- Campus lawn & joyful crowd silhouettes -->
+    <rect x="0" y="362" width="800" height="138" fill="#064e3b"/>
+    <g fill="#0b1b33">
+      <circle cx="48" cy="408" r="12"/><ellipse cx="48" cy="448" rx="18" ry="30"/><circle cx="104" cy="420" r="12"/><ellipse cx="104" cy="460" rx="18" ry="30"/><circle cx="160" cy="432" r="12"/><ellipse cx="160" cy="472" rx="18" ry="30"/><circle cx="216" cy="408" r="12"/><ellipse cx="216" cy="448" rx="18" ry="30"/><circle cx="272" cy="420" r="12"/><ellipse cx="272" cy="460" rx="18" ry="30"/><circle cx="328" cy="432" r="12"/><ellipse cx="328" cy="472" rx="18" ry="30"/><circle cx="384" cy="408" r="12"/><ellipse cx="384" cy="448" rx="18" ry="30"/><circle cx="440" cy="420" r="12"/><ellipse cx="440" cy="460" rx="18" ry="30"/><circle cx="496" cy="432" r="12"/><ellipse cx="496" cy="472" rx="18" ry="30"/><circle cx="552" cy="408" r="12"/><ellipse cx="552" cy="448" rx="18" ry="30"/><circle cx="608" cy="420" r="12"/><ellipse cx="608" cy="460" rx="18" ry="30"/><circle cx="664" cy="432" r="12"/><ellipse cx="664" cy="472" rx="18" ry="30"/><circle cx="720" cy="408" r="12"/><ellipse cx="720" cy="448" rx="18" ry="30"/>
+    </g>
+    <g transform="translate(55,340) scale(1.05)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#065f46"/>
+      <circle cx="-6" cy="-12" r="13" fill="#10b981"/>
+      <circle cx="7" cy="-8" r="10" fill="#10b981" opacity="0.85"/>
+    </g><g transform="translate(745,338) scale(1.1)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#065f46"/>
+      <circle cx="-6" cy="-12" r="13" fill="#10b981"/>
+      <circle cx="7" cy="-8" r="10" fill="#10b981" opacity="0.85"/>
+    </g>
+    
+</svg>

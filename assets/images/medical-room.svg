@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Campus Health and First Aid Room illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2544"/>
+      <stop offset="65%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#1e4e79"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="navyRoof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0b1b33"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  
+    <rect x="0" y="382" width="800" height="118" fill="url(#grass)"/>
+    <g filter="url(#softShadow)">
+      <rect x="195" y="195" width="410" height="195" rx="8" fill="#ffffff"/>
+      <rect x="180" y="178" width="440" height="22" rx="4" fill="#10b981"/>
+      <rect x="195" y="200" width="410" height="6" fill="#0f2544"/>
+      <!-- Cross emblem -->
+      <circle cx="400" cy="252" r="34" fill="#ecfdf5" stroke="#10b981" stroke-width="4"/>
+      <rect x="392" y="232" width="16" height="40" rx="3" fill="#10b981"/>
+      <rect x="380" y="244" width="40" height="16" rx="3" fill="#10b981"/>
+      <rect x="222" y="240" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="222" y="240" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="282" y="240" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="282" y="240" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="222" y="300" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="222" y="300" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="282" y="300" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="282" y="300" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/>
+      <rect x="472" y="240" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="472" y="240" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="532" y="240" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="532" y="240" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="472" y="300" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="472" y="300" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/><rect x="532" y="300" width="46" height="44" rx="2" fill="url(#glass)" opacity="0.92"/><rect x="532" y="300" width="16.1" height="44" rx="1" fill="#ffffff" opacity="0.22"/>
+      <rect x="364" y="318" width="72" height="72" rx="4" fill="#0f2544"/>
+      <rect x="372" y="326" width="56" height="64" rx="2" fill="#38bdf8" opacity="0.65"/>
+    </g>
+    <g transform="translate(112,376) scale(1.1)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#059669"/>
+      <circle cx="-6" cy="-12" r="13" fill="#34d399"/>
+      <circle cx="7" cy="-8" r="10" fill="#34d399" opacity="0.85"/>
+    </g><g transform="translate(688,376) scale(1.1)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#059669"/>
+      <circle cx="-6" cy="-12" r="13" fill="#34d399"/>
+      <circle cx="7" cy="-8" r="10" fill="#34d399" opacity="0.85"/>
+    </g>
+    
+</svg>

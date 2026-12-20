@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive 3D Photographic Exhibition of Sangamner Nagarpalika Arts, D. J. Malpani Commerce & B. N. Sarda Science College featuring 20 authentic campus photographs." />
+  <title>3D Photo Exhibition &amp; Gallery — Sangamner College 3D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="gallery">
+  <a href="#main-content" class="skip-link">Skip to 3D gallery exhibition</a>
+  <div id="official-bar-host"></div>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <section class="page-banner" style="padding:2.5rem 0 2rem;">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;">
+          <div>
+            <span class="badge badge-glass">Authentic 3D Exhibition</span>
+            <h1 style="margin:0.5rem 0 0.45rem;">Sangamner College 3D Photo Gallery</h1>
+            <p style="font-size:0.96rem;">Explore 20 authentic photographs from <strong>sangamnercollege.edu.in</strong> inside a rotatable Three.js architectural rotunda or switch to the curated grid archive.</p>
+          </div>
+          <div class="ex-mode-switch" role="group" aria-label="Gallery view mode">
+            <button type="button" class="hud-btn active" id="btn-view-3d">3D Exhibition</button>
+            <button type="button" class="hud-btn" id="btn-view-grid">Curated Grid</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Navigation Bar -->
+    <section class="ex-controls-strip">
+      <div class="container">
+        <div class="ex-cat-scroll" id="gallery-cat-bar" role="group" aria-label="Filter exhibition by category"></div>
+        <div class="ex-meta-row">
+          <span id="gallery-count-label" style="font-size:0.84rem;color:#475569;font-weight:600;">Loading exhibition…</span>
+          <span style="font-size:0.78rem;color:#64748b;">Sources: <code>assets/images/real/PHOTO_CREDITS.md</code> · Dedicated Physics lab &amp; canteen photos omitted until officially available.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Genuine Interactive 3D Exhibition Rotunda -->
+    <section class="ex-3d-stage" id="gallery-3d-stage" aria-label="Interactive 3D photographic exhibition space">
+      <div class="scene-loader" id="gallery-loader" role="status" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <div style="font-weight:700;">Preparing 3D Photographic Rotunda…</div>
+        <div style="font-size:0.82rem;color:rgba(226,232,240,0.72);">Loading authentic Sangamner College photographs</div>
+      </div>
+
+      <div class="ex-canvas-wrap" id="gallery-canvas-wrap"></div>
+
+      <div class="webgl-fallback" id="gallery-fallback" style="display:none;">
+        <h2 style="margin:0 0 0.5rem;">WebGL Unavailable — Switched to Curated Grid</h2>
+        <p style="max-width:520px;color:rgba(226,232,240,0.85);">Your browser cannot display WebGL 3D. Use the Curated Grid view below to browse all 20 authentic photographs.</p>
+      </div>
+
+      <!-- Floating Exhibition Toolbar -->
+      <div class="ex-toolbar hud-card" role="toolbar" aria-label="3D exhibition camera controls">
+        <button type="button" class="hud-btn" id="btn-gal-prev" aria-label="Previous exhibition frame">← Prev</button>
+        <button type="button" class="hud-btn" id="btn-gal-next" aria-label="Next exhibition frame">Next →</button>
+        <button type="button" class="hud-btn" id="btn-gal-orbit">Auto-Orbit</button>
+        <button type="button" class="hud-btn" id="btn-gal-theme">Daylight Atrium</button>
+        <button type="button" class="hud-btn" id="btn-gal-reset">Reset View</button>
+      </div>
+
+      <!-- Selected Photograph Caption Card -->
+      <aside class="ex-caption-card hud-card" id="gallery-caption-card" aria-live="polite">
+        <button type="button" class="info-panel-close" id="cap-close" aria-label="Close frame focus">✕</button>
+        <span class="badge badge-glass" id="cap-category" style="align-self:flex-start;">Campus</span>
+        <h2 id="cap-title">Select a Photograph</h2>
+        <p id="cap-text">Click any framed photograph inside the 3D rotunda to move the camera in front of it.</p>
+        <button type="button" class="btn btn-primary btn-sm" id="cap-enlarge">Enlarge Photograph (Full View)</button>
+      </aside>
+
+      <!-- Hint Pill -->
+      <div class="ex-hint">Drag to Orbit · Scroll/Pinch to Zoom · Click Frame to Inspect · Arrow Keys to Step</div>
+
+      <!-- Interactive Filmstrip Drawer -->
+      <div class="ex-filmstrip-wrap">
+        <div class="ex-filmstrip" id="gallery-filmstrip" aria-label="Quick select exhibition photographs"></div>
+      </div>
+
+      <div class="hover-tooltip" id="gallery-tooltip" aria-hidden="true"></div>
+    </section>
+
+    <!-- Curated Grid Archive (toggleable + accessible fallback) -->
+    <section class="section" id="gallery-grid-section" style="display:none;">
+      <div class="container">
+        <div class="grid grid-3" id="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script type="module" src="assets/js/gallery.js"></script>
+</body>
+</html>

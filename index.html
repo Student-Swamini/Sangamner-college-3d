@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sangamner College 3D — Interactive virtual campus and college information explorer for Sangamner Nagarpalika Arts, D. J. Malpani Commerce & B. N. Sarda Science College (Autonomous), Sangamner." />
+  <title>Sangamner College 3D — Interactive Virtual Campus Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="home">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="official-bar-host"></div>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <!-- Hero Section with Live Interactive 3D Campus -->
+    <section class="hero" aria-label="Sangamner College 3D Hero">
+      <div class="hero-canvas-wrap" id="hero-canvas-wrap" aria-hidden="true"></div>
+      <div class="hero-vignette"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="badge badge-glass">Autonomous (UGC, 2020) · NAAC 'A+' (CGPA 3.58)</span>
+          <h1>Explore <span class="gradient-text">Sangamner College</span> in a New Dimension</h1>
+          <p>
+            Discover our campus, explore academic departments, experience college life, and navigate the facilities of
+            <strong>Sangamner Nagarpalika Arts, D. J. Malpani Commerce &amp; B. N. Sarda Science College</strong>
+            through an interactive 3D experience.
+          </p>
+          <div class="hero-actions">
+            <a href="explorer.html" class="btn btn-primary">🧭 Explore 3D Campus</a>
+            <a href="facilities.html" class="btn btn-outline-light">View Facilities</a>
+          </div>
+          <div class="hero-hint">
+            <span>Drag the scene to orbit real Sangamner College photographs in 3D space</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-floating-card" aria-label="Campus spotlight">
+        <span class="badge badge-emerald">Est. Jan 23, 1961</span>
+        <h3>Shikshan Prasarak Sanstha</h3>
+        <p>50-acre eco-friendly campus at Ghulewadi, NH–50, Sangamner — affiliated with Savitribai Phule Pune University (SPPU).</p>
+        <a href="about.html" class="btn btn-gold btn-sm" style="width:100%;">About Sangamner College →</a>
+      </aside>
+    </section>
+
+    <!-- Verified Highlights Strip -->
+    <section class="stats-strip" aria-label="College Highlights">
+      <div class="container">
+        <div class="stats-grid" id="home-stats"></div>
+      </div>
+    </section>
+
+    <!-- Welcome & Quick Navigation -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="badge badge-sky">Welcome</span>
+            <h2 class="section-title">One Campus. Three Streams. Infinite Discovery.</h2>
+            <p class="section-subtitle">
+              Built as an interactive student guide for prospective learners, parents, and visitors — bringing together verified institutional facts and a stylized 3D virtual campus.
+            </p>
+          </div>
+          <a href="about.html" class="btn btn-outline-dark btn-sm">Institutional Profile →</a>
+        </div>
+
+        <div class="grid grid-4 reveal">
+          <a href="explorer.html" class="quick-tile">
+            <div class="quick-tile-icon">🧊</div>
+            <h3 style="margin:0;color:#0b1b33;font-size:1.05rem;">3D Campus Explorer</h3>
+            <p style="margin:0;color:#475569;font-size:0.88rem;">Orbit, zoom, search buildings, toggle day/dusk lighting, and take a guided virtual tour.</p>
+          </a>
+          <a href="departments.html" class="quick-tile">
+            <div class="quick-tile-icon">🎓</div>
+            <h3 style="margin:0;color:#0b1b33;font-size:1.05rem;">Academic Departments</h3>
+            <p style="margin:0;color:#475569;font-size:0.88rem;">Explore Humanities, Commerce &amp; Management, Science &amp; Technology, and Vocational streams.</p>
+          </a>
+          <a href="facilities.html" class="quick-tile">
+            <div class="quick-tile-icon">📚</div>
+            <h3 style="margin:0;color:#0b1b33;font-size:1.05rem;">Campus Facilities</h3>
+            <p style="margin:0;color:#475569;font-size:0.88rem;">1,22,000+ book library, 400m track Gymkhana, science &amp; IT labs, hostels, and auditorium.</p>
+          </a>
+          <a href="visitor-guide.html" class="quick-tile">
+            <div class="quick-tile-icon">🗺️</div>
+            <h3 style="margin:0;color:#0b1b33;font-size:1.05rem;">Visitor Guide</h3>
+            <p style="margin:0;color:#475569;font-size:0.88rem;">Verified Ghulewadi NH–50 address, office contacts, and quick 3D navigation links.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departments Preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="badge badge-emerald">Academics</span>
+            <h2 class="section-title">Arts, Commerce &amp; Science Departments</h2>
+            <p class="section-subtitle">Verified academic structure of Sangamner College (Autonomous), affiliated to Savitribai Phule Pune University.</p>
+          </div>
+          <a href="departments.html" class="btn btn-navy btn-sm">All Departments →</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-dept-preview"></div>
+      </div>
+    </section>
+
+    <!-- Campus Life Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="badge badge-gold">Vibrant Community</span>
+            <h2 class="section-title">Campus Life Beyond Classrooms</h2>
+            <p class="section-subtitle">Active NCC &amp; NSS units, acclaimed Gymkhana sports excellence, cultural festivals, and academic workshops.</p>
+          </div>
+          <a href="campus-life.html" class="btn btn-outline-dark btn-sm">Explore Campus Life →</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-life-preview"></div>
+      </div>
+    </section>
+
+    <!-- Events & Notices Preview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="badge badge-gold">Notice Board (Sample Content)</span>
+            <h2 class="section-title">Events &amp; Announcements Preview</h2>
+            <p class="section-subtitle">Demonstration notices only — not connected to a live official feed. Verify official circulars at sangamnercollege.edu.in.</p>
+          </div>
+          <a href="events.html" class="btn btn-navy btn-sm">Open Notice Board →</a>
+        </div>
+        <div class="grid reveal" id="home-events-preview"></div>
+      </div>
+    </section>
+
+    <!-- Campus Gallery Preview -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="badge badge-glass">Authentic Photography</span>
+            <h2 class="section-title">Sangamner College Photo Gallery</h2>
+            <p class="section-subtitle">20 authentic photographs sourced from sangamnercollege.edu.in. Click any image to open the full-screen lightbox.</p>
+          </div>
+          <a href="gallery.html" class="btn btn-outline-light btn-sm">Full Gallery →</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-gallery-preview"></div>
+      </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="section">
+      <div class="container">
+        <div class="callout reveal">
+          <div>
+            <h3>Ready to walk through Sangamner College virtually?</h3>
+            <p>Open the full-screen 3D Campus Explorer with clickable buildings, smart search, category filters, lighting modes, and a 12-stop guided campus tour.</p>
+          </div>
+          <a href="explorer.html" class="btn btn-gold">Launch 3D Campus Explorer →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script type="module" src="assets/js/pages.js"></script>
+</body>
+</html>

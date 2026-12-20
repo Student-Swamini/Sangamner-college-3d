@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Campus Canteen architectural illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2544"/>
+      <stop offset="65%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1e4e79"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="navyRoof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0b1b33"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+    
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  
+    <circle cx="150" cy="110" r="46" fill="#fde68a" opacity="0.78"/>
+    <g transform="translate(540,95) scale(0.9)" fill="#e0f2fe" opacity="0.16">
+      <rect x="-46" y="-8" width="92" height="20" rx="10"/>
+      <circle cx="-22" cy="-10" r="16"/>
+      <circle cx="4" cy="-16" r="22"/>
+      <circle cx="28" cy="-8" r="14"/>
+    </g>
+    <rect x="0" y="378" width="800" height="122" fill="url(#grass)"/>
+    <rect x="0" y="405" width="800" height="28" fill="#e2e8f0"/>
+    <g filter="url(#softShadow)">
+      <!-- Modern pavilion canteen -->
+      <rect x="130" y="220" width="540" height="175" rx="8" fill="#f8fafc"/>
+      <polygon points="100,224 140,178 660,178 700,224" fill="url(#navyRoof)"/>
+      <rect x="108" y="220" width="584" height="8" rx="2" fill="url(#goldGrad)"/>
+      <!-- Striped awning -->
+      <rect x="150" y="228" width="25" height="28" rx="2" fill="#10b981"/><rect x="200" y="228" width="25" height="28" rx="2" fill="#f8fafc"/><rect x="250" y="228" width="25" height="28" rx="2" fill="#10b981"/><rect x="300" y="228" width="25" height="28" rx="2" fill="#f8fafc"/><rect x="350" y="228" width="25" height="28" rx="2" fill="#10b981"/><rect x="400" y="228" width="25" height="28" rx="2" fill="#f8fafc"/><rect x="450" y="228" width="25" height="28" rx="2" fill="#10b981"/><rect x="500" y="228" width="25" height="28" rx="2" fill="#f8fafc"/><rect x="550" y="228" width="25" height="28" rx="2" fill="#10b981"/><rect x="600" y="228" width="25" height="28" rx="2" fill="#f8fafc"/>
+      <rect x="175" y="228" width="25" height="28" rx="2" fill="#047857"/><rect x="225" y="228" width="25" height="28" rx="2" fill="#e2e8f0"/><rect x="275" y="228" width="25" height="28" rx="2" fill="#047857"/><rect x="325" y="228" width="25" height="28" rx="2" fill="#e2e8f0"/><rect x="375" y="228" width="25" height="28" rx="2" fill="#047857"/><rect x="425" y="228" width="25" height="28" rx="2" fill="#e2e8f0"/><rect x="475" y="228" width="25" height="28" rx="2" fill="#047857"/><rect x="525" y="228" width="25" height="28" rx="2" fill="#e2e8f0"/><rect x="575" y="228" width="25" height="28" rx="2" fill="#047857"/><rect x="625" y="228" width="25" height="28" rx="2" fill="#e2e8f0"/>
+      <!-- Large sunlit glass windows -->
+      <rect x="165" y="270" width="150" height="108" rx="4" fill="#0b1b33"/>
+      <rect x="171" y="276" width="138" height="96" rx="2" fill="#fde68a" opacity="0.78"/>
+      <rect x="335" y="270" width="130" height="124" rx="4" fill="#0b1b33"/>
+      <rect x="342" y="277" width="116" height="110" rx="2" fill="url(#glass)" opacity="0.7"/>
+      <line x1="400" y1="277" x2="400" y2="387" stroke="#0b1b33" stroke-width="3"/>
+      <rect x="485" y="270" width="150" height="108" rx="4" fill="#0b1b33"/>
+      <rect x="491" y="276" width="138" height="96" rx="2" fill="#fde68a" opacity="0.78"/>
+      <!-- Warm cafe pendant lights inside -->
+      <circle cx="215" cy="296" r="8" fill="#f59e0b"/><circle cx="265" cy="296" r="8" fill="#f59e0b"/>
+      <circle cx="535" cy="296" r="8" fill="#f59e0b"/><circle cx="585" cy="296" r="8" fill="#f59e0b"/>
+      <!-- Coffee cup roof emblem -->
+      <rect x="378" y="138" width="44" height="36" rx="8" fill="#f8fafc"/>
+      <path d="M422 146 Q436 146 436 156 Q436 166 422 166" fill="none" stroke="#f8fafc" stroke-width="5"/>
+      <path d="M390 128 Q394 118 390 110 M402 128 Q406 116 402 106 M414 128 Q418 118 414 110" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+      <!-- Outdoor umbrella tables -->
+      <g transform="translate(225,418)">
+        <line x1="0" y1="-40" x2="0" y2="18" stroke="#334155" stroke-width="4"/>
+        <path d="M-42 -36 Q0 -62 42 -36 Z" fill="#f59e0b"/>
+        <rect x="-26" y="-4" width="52" height="7" rx="3" fill="#ffffff"/>
+      </g>
+      <g transform="translate(575,418)">
+        <line x1="0" y1="-40" x2="0" y2="18" stroke="#334155" stroke-width="4"/>
+        <path d="M-42 -36 Q0 -62 42 -36 Z" fill="#38bdf8"/>
+        <rect x="-26" y="-4" width="52" height="7" rx="3" fill="#ffffff"/>
+      </g>
+    </g>
+    <g transform="translate(72,372) scale(1.15)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#059669"/>
+      <circle cx="-6" cy="-12" r="13" fill="#34d399"/>
+      <circle cx="7" cy="-8" r="10" fill="#34d399" opacity="0.85"/>
+    </g><g transform="translate(730,370) scale(1.12)">
+      <ellipse cx="0" cy="24" rx="18" ry="6" fill="#064e3b" opacity="0.32"/>
+      <rect x="-3" y="4" width="6" height="20" rx="2" fill="#78350f"/>
+      <circle cx="0" cy="-6" r="18" fill="#059669"/>
+      <circle cx="-6" cy="-12" r="13" fill="#34d399"/>
+      <circle cx="7" cy="-8" r="10" fill="#34d399" opacity="0.85"/>
+    </g>
+    
+</svg>
